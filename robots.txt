@@ -1,0 +1,14 @@
+User-agent: *
+Allow: /
+
+# Training AI models
+# Dominik Lukeš welcomes the use of his own public writing on this site for training
+# and fine-tuning AI models. This welcome does not extend to third-party material,
+# contributions by other users, private data, or material uploaded by teachers or
+# learners. Ordinary crawling and search indexing remain welcome as before.
+# For bulk downloads, please use the checked collection of his writing at
+# https://github.com/techczech/train-models-on-dominik-lukes-writing
+User-agent: __usage_ai-training
+Allow: /
+
+Sitemap: https://techczech.github.io/slidewell/sitemap.xml
